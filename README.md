@@ -1,3 +1,5 @@
+![Last Mile Gameplay](/image.png)
+
 # LAST MILE
 
 A co-op delivery adventure built in **Godot 4.8** (GDScript, everything generated in code - no external art).
