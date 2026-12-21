@@ -1,4 +1,4 @@
-![Last Mile Gameplay](/image.png)
+![Last Mile Gameplay](image.png)
 
 # LAST MILE
 
