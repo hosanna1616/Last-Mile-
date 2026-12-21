@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "reference-to-game": {
+      "source": "gokayfem/reference-to-game",
+      "sourceType": "github",
+      "skillPath": "skills/reference-to-game/SKILL.md",
+      "computedHash": "7685de1802cf4ba5837a4415c41fe5a669691970a213a4f48421cc041c477b74"
+    }
+  }
+}
