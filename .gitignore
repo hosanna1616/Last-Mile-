@@ -1,0 +1,6 @@
+.godot/
+shots/
+_old/
+*.log
+.claude/
+.agents/
