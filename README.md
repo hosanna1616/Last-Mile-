@@ -28,6 +28,6 @@ neighbours, a jet-boat canyon and a mountain trail to a summit - where the **Mod
 
 ## Online co-op
 Press **INV** -> *INVITE (HOST)*; your friend presses **INV**, types your address and presses *JOIN*
-(same network, or forward UDP 24565 / use a VPN). They control the sister.
+(same network, or forward UDP 24565 / use a VPN). They will control the sister.
 
 
